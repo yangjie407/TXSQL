@@ -1176,6 +1176,6 @@ class ha_innopart : public ha_innobase,
   }
 
  public:
-  bool prepare_backquery(THD *thd, time_t t) override;
+  bool prepare_backquery(THD *thd, time_t t, bool up_info) override;
 };
 #endif /* ha_innopart_h */
